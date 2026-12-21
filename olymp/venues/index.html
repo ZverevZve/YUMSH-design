@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Площадки олимпиады ЮМШ · ЮМШ</title>
+<link href="/YUMSH-design/images/fav/favicon-32x32.png" rel="icon"/>
+<link href="/YUMSH-design/static/quint/styles.css?v=6ebfaa460" rel="stylesheet"/>
+<link href="/YUMSH-design/static/quint/custom.css?v=5203178b6" rel="stylesheet"/>
+<link href="/YUMSH-design/static/quint/school.css?v=amber2" rel="stylesheet"/>
+<script defer="" src="/YUMSH-design/static/quint/page-buttons.js?v=5641a700d"></script>
+<link href="/YUMSH-design/static/quint/clubs.css?v=61ace00db" rel="stylesheet"/>
+<script defer="" src="/YUMSH-design/static/quint/timeline.js?v=5e0948279"></script>
+<link href="/YUMSH-design/static/openlayers/ol.css" rel="stylesheet"/>
+<link href="/YUMSH-design/static/quint/venues.css?v=d92b5f35f" rel="stylesheet"/>
+<script defer="" src="/YUMSH-design/static/openlayers/ol.js"></script>
+<script defer="" src="/YUMSH-design/static/quint/venues.js?v=3c55c1ed4"></script>
+</head><body>
+<header>
+<div class="logo h-card"><a class="u-url" href="/YUMSH-design/"><img alt="" class="site-logo u-photo" src="/YUMSH-design/images/logo.png"/><span>Юношеская Математическая Школа</span></a></div>
+<nav class="menu"><ul>
+<li><a href="/YUMSH-design/aboutus/"><h3>О ЮМШ</h3></a></li>
+<li><a href="/YUMSH-design/questions/"><h3>Вопросы</h3></a></li>
+<li><a href="/YUMSH-design/news/"><h3>Новости</h3></a></li>
+<li><a aria-label="ВК — группа ЮМШ (в новой вкладке)" href="https://vk.com/yumsh.spbu" rel="noopener noreferrer" target="_blank"><h3>ВК</h3></a></li>
+</ul></nav>
+</header>
+<section class="hero">
+<div><h1 class="p-name">Площадки олимпиады ЮМШ</h1></div>
+</section>
+<main class="post h-entry container row">
+<article class="post e-content">
+<nav aria-label="На уровень выше" class="return-links"><a href="/YUMSH-design/olymp/"><span aria-hidden="true">←</span> Олимпиада ЮМШ</a></nav>
+<aside class="venue-notice"><p>Список площадок может измениться.</p></aside>
+<p>За пределами Санкт-Петербурга и Москвы заранее свяжитесь с координатором и получите подтверждение участия.</p>
+<section class="venues">
+<div hidden="" id="v-tools">
+<div class="v-bar">
+<button aria-pressed="true" data-tour="all" type="button">Все</button>
+<button aria-pressed="false" data-tour="junior" type="button"><i></i>Младший · 4–6</button>
+<button aria-pressed="false" data-tour="senior" type="button"><i class="senior"></i>Старший · 7–11</button>
+<input aria-label="Поиск по городу, адресу или координатору" placeholder="Город, адрес или фамилия" type="search"/>
+</div>
+<div aria-label="Карта городов проведения олимпиады" data-base="/YUMSH-design/static/openlayers/" id="v-map"></div>
+<div class="v-bar"><span><i class="both"></i>Оба тура · Метки показывают центры городов</span>
+<button id="v-reset" type="button">Сбросить фильтры и масштаб</button>
+</div>
+</div>
+<h2>Координаторы и адреса</h2>
+<div id="v-count" role="status"></div>
+<div class="v-grid">
+<section class="v-card" data-city="Алматы, Казахстан" data-junior="1" data-lat="43.24" data-lon="76.94" data-senior="1" id="venue-26">
+<h3>Алматы, Казахстан</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Ладыгина 35а, Частная школа "PhysTech School Almaty"</div>
+<strong>Ибатулин Ибрагим Жоржевич</strong>
+<div><a href="tel:+77776141255">+77776141255</a></div>
+</section>
+<section class="v-card" data-city="Амстердам, Нидерланды" data-junior="1" data-lat="52.37" data-lon="4.9" data-senior="0" id="venue-27">
+<h3>Амстердам, Нидерланды</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">Amsterdam Zuid</div>
+<strong>Шестимерова Екатерина</strong>
+<div><a href="https://t.me/shestimerova" rel="nofollow">https://t.me/shestimerova</a></div>
+</section>
+<section class="v-card" data-city="Архангельск" data-junior="1" data-lat="64.54" data-lon="40.54" data-senior="0" id="venue-1">
+<h3>Архангельск</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">набережная Северной Двины 111 аудитория 203</div>
+<strong>Фефилова Елена Фёдоровна</strong>
+<div><a href="tel:+79212444313">+79212444313</a></div>
+<div><a href="mailto:fefilova.helen@mail.ru">fefilova.helen@mail.ru</a></div>
+</section>
+<section class="v-card" data-city="Архангельск" data-junior="0" data-lat="64.54" data-lon="40.54" data-senior="1" id="venue-34">
+<h3>Архангельск</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">Набережная Северной Двины, 111, АМИ имени В. И. Воронина</div>
+<strong>Фефилова Елена Фёдоровна</strong>
+<div><a href="tel:+79212444313">+79212444313</a></div>
+</section>
+<section class="v-card" data-city="Баар, Швейцария" data-junior="1" data-lat="47.2" data-lon="8.53" data-senior="1" id="venue-28">
+<h3>Баар, Швейцария</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">Oberdorfstrasse 13, 6340 Baar, школа "Skazka-Zug"</div>
+<strong>Ася Вальтман</strong>
+<div><a href="tel:+41772078298">+41772078298</a></div>
+<div><a href="mailto:assia@valtman.name">assia@valtman.name</a></div>
+</section>
+<section class="v-card" data-city="Барнаул" data-junior="1" data-lat="53.35" data-lon="83.78" data-senior="1" id="venue-2">
+<h3>Барнаул</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул Гоголя, 85в, центр "Грани"</div>
+<strong>Костина Ольга Станиславовна</strong>
+<div><a href="tel:+79132104157">+79132104157</a></div>
+<div><a href="mailto:grani_17@mail.ru">grani_17@mail.ru</a></div>
+</section>
+<section class="v-card" data-city="Белград, Сербия" data-junior="0" data-lat="44.81" data-lon="20.46" data-senior="1" id="venue-46">
+<h3>Белград, Сербия</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">Уточните адрес у координатора</div>
+<strong>Нетрусова Наталья Михайловна</strong>
+<div><a href="https://t.me/natnetint" rel="nofollow">https://t.me/natnetint</a></div>
+</section>
+<section class="v-card" data-city="Владикавказ" data-junior="1" data-lat="43.02" data-lon="44.68" data-senior="0" id="venue-3">
+<h3>Владикавказ</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Пожарского, 21/37</div>
+<strong>Абатурова Вера Сергеевна</strong>
+<div><a href="tel:+79188261368">+79188261368</a></div>
+<div><a href="mailto:veronika-abaturova@yandex.ru">veronika-abaturova@yandex.ru</a></div>
+</section>
+<section class="v-card" data-city="Владикавказ" data-junior="0" data-lat="43.02" data-lon="44.68" data-senior="1" id="venue-35">
+<h3>Владикавказ</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Пожарского, 21/37</div>
+<strong>Абатурова Вера Сергеевна</strong>
+<div><a href="tel:+79188261368">+79188261368</a></div>
+<div><a href="mailto:veronika-abaturova@yandex.ru">veronika-abaturova@yandex.ru</a></div>
+<div class="v-note">Только для участников из Северной Осетии — Алании</div>
+</section>
+<section class="v-card" data-city="Вологда" data-junior="1" data-lat="59.22" data-lon="39.89" data-senior="1" id="venue-4">
+<h3>Вологда</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Пролетарская, 18, БОУ ВО "Вологодский многопрофильный лицей"</div>
+<strong>Варганова Ольга Витальевна</strong>
+<div><a href="tel:+79114488747">+79114488747</a></div>
+<div><a href="mailto:olga.varganova@inbox.ru">olga.varganova@inbox.ru</a></div>
+</section>
+<section class="v-card" data-city="Екатеринбург" data-junior="1" data-lat="56.84" data-lon="60.6" data-senior="0" id="venue-5">
+<h3>Екатеринбург</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">Малышева 36, офис 212, кружок олимпиадной математики "Hogmaths"</div>
+<strong>Исаак Евгений Анатольевич</strong>
+<div><a href="tel:+79630397683">+79630397683</a></div>
+<div><a href="mailto:evgeny-11@ya.ru">evgeny-11@ya.ru</a></div>
+<div class="v-note">Только для участников из Свердловской области</div>
+</section>
+<section class="v-card" data-city="Екатеринбург" data-junior="0" data-lat="56.84" data-lon="60.6" data-senior="1" id="venue-36">
+<h3>Екатеринбург</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">УрФУ, ул. Тургенева, 4</div>
+<strong>Першаков Максим Вадимович</strong>
+<div><a href="tel:+79122650785">+79122650785</a></div>
+<div><a href="mailto:Mper192@yandex.ru">Mper192@yandex.ru</a></div>
+<div class="v-note">Только для участников из Свердловской области</div>
+</section>
+<section class="v-card" data-city="Ереван, Армения" data-junior="1" data-lat="40.18" data-lon="44.51" data-senior="1" id="venue-29">
+<h3>Ереван, Армения</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">Наири Зарьяна 2/3, Nyberg School Yerevan</div>
+<strong>Самойлова Ольга Евгеньевна</strong>
+<div><a href="mailto:GeraOlga91@gmail.com">GeraOlga91@gmail.com</a></div>
+</section>
+<section class="v-card" data-city="Ижевск" data-junior="0" data-lat="56.85" data-lon="53.21" data-senior="1" id="venue-47">
+<h3>Ижевск</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">Центр современного образования «Семь Пядей», ул. Карла Маркса, 246</div>
+<strong>Кучурин Андрей Игоревич</strong>
+<div><a href="tel:+79120277396">+79120277396</a></div>
+<div><a href="mailto:7pjadej@gmail.com">7pjadej@gmail.com</a></div>
+<div class="v-note">Телефон центра +7 912 767-82-81</div>
+</section>
+<section class="v-card" data-city="Иркутск" data-junior="1" data-lat="52.29" data-lon="104.28" data-senior="1" id="venue-6">
+<h3>Иркутск</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Профсоюзная, д.3, РЖД Лицей №14</div>
+<strong>Зенцов Андрей Григорьевич</strong>
+<div><a href="mailto:agz@mail.ru">agz@mail.ru</a></div>
+<div class="v-note">Только для участников из Иркутской обл.</div>
+</section>
+<section class="v-card" data-city="Казань" data-junior="1" data-lat="55.79" data-lon="49.12" data-senior="0" id="venue-7">
+<h3>Казань</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Тази Гиззата 7/17, 2 этаж (ОЦ «Одаренный ребенок»)</div>
+<strong>Гатауллина Дина Рафиковна</strong>
+<div><a href="tel:+79179001214">+79179001214</a></div>
+<div><a href="mailto:olymp@kazan-math.info">olymp@kazan-math.info</a></div>
+<div class="v-note">Только для участников из Казани</div>
+</section>
+<section class="v-card" data-city="Казань" data-junior="1" data-lat="55.79" data-lon="49.12" data-senior="1" id="venue-8">
+<h3>Казань</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Карла Фукса 11/6, АНО "Казанский математический центр"</div>
+<strong>Мухаметгалиев Ильнур Ильгизович</strong>
+<div><a href="tel:+79178673249">+79178673249</a></div>
+<div><a href="mailto:ilnur.muhametgal@gmail.com">ilnur.muhametgal@gmail.com</a></div>
+<div class="v-note">Только для участников из Татарстана</div>
+</section>
+<section class="v-card" data-city="Казань" data-junior="0" data-lat="55.79" data-lon="49.12" data-senior="1" id="venue-37">
+<h3>Казань</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Тази Гиззата 7/17, 2 этаж (ОЦ «Одаренный ребенок»)</div>
+<strong>Валиева Ралина Илфатовна</strong>
+<div><a href="tel:+79179001214">+79179001214</a></div>
+<div><a href="mailto:olymp@kazan-math.info">olymp@kazan-math.info</a></div>
+<div class="v-note">Только для участников из Татарстана</div>
+</section>
+<section class="v-card" data-city="Калининград" data-junior="0" data-lat="54.71" data-lon="20.51" data-senior="1" id="venue-48">
+<h3>Калининград</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ГАУ КО ОО ШИЛИ, ул. Каштановая аллея, 141–143</div>
+<strong>Тя Глеб Мангукович</strong>
+<div><a href="tel:+79216147747">+79216147747</a></div>
+<div><a href="mailto:glebtya@yandex.ru">glebtya@yandex.ru</a></div>
+</section>
+<section class="v-card" data-city="Киров" data-junior="1" data-lat="58.6" data-lon="49.66" data-senior="1" id="venue-9">
+<h3>Киров</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">Октябрьский пр-т, 87а, КОГАОУ ДО ЦДООШ</div>
+<strong>Старостина Ольга Валентиновна</strong>
+<div><a href="tel:+78332712171">+78332712171</a></div>
+<div>доб. 1, <a href="mailto:math.cdoosh@gmail.com">math.cdoosh@gmail.com</a></div>
+<div class="v-note">Только для участников из Кировской области</div>
+</section>
+<section class="v-card" data-city="Красноярск" data-junior="1" data-lat="56.01" data-lon="92.87" data-senior="1" id="venue-11">
+<h3>Красноярск</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Борисова, 5, Физико-математическая школа-интернат ФГАОУ ВО «Сибирский федеральный университет»</div>
+<strong>Зотов Игорь Николаевич</strong>
+<div><a href="tel:+79135940886">+79135940886</a></div>
+<div><a href="mailto:zotovin@rambler.ru">zotovin@rambler.ru</a></div>
+</section>
+<section class="v-card" data-city="Курган" data-junior="1" data-lat="55.44" data-lon="65.34" data-senior="0" id="venue-10">
+<h3>Курган</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Томина, 53, ЦДМО, аудитория 302</div>
+<strong>Южаков Олег Иванович</strong>
+<div><a href="https://t.me/OI_1973" rel="nofollow">https://t.me/OI_1973</a></div>
+<div class="v-note">Только для участников из Курганской области</div>
+</section>
+<section class="v-card" data-city="Липецк" data-junior="0" data-lat="52.61" data-lon="39.6" data-senior="1" id="venue-49">
+<h3>Липецк</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">Лицей № 44, ул. Плеханова, 51А</div>
+<strong>Подаев Михаил Валерьевич</strong>
+<div><a href="mailto:podaev86@gmail.com">podaev86@gmail.com</a></div>
+</section>
+<section class="v-card" data-city="Москва" data-junior="1" data-lat="55.75" data-lon="37.62" data-senior="1" id="venue-12">
+<h3>Москва</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">Т-Банк, ул. Грузинский Вал, 7</div>
+<div class="v-note">Предварительная регистрация через сайт обязательна, связываться с организаторами заранее не нужно. Регламент и распорядок проведения олимпиады совпадают с регламентом и распорядком в Санкт-Петербурге. Начало в 11.00. Для участия обязателен паспорт или свидетельство о рождении.</div>
+</section>
+<section class="v-card" data-city="Набережные Челны" data-junior="1" data-lat="55.74" data-lon="52.4" data-senior="1" id="venue-13">
+<h3>Набережные Челны</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул Главмосстроевцев, дом 2, гимназия 26</div>
+<strong>Баева Любовь Владимировна</strong>
+<div><a href="tel:+79172789661">+79172789661</a></div>
+<div><a href="mailto:l_baeva@mail.ru">l_baeva@mail.ru</a></div>
+</section>
+<section class="v-card" data-city="Новосибирск" data-junior="1" data-lat="55.03" data-lon="82.92" data-senior="0" id="venue-14">
+<h3>Новосибирск</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">проспект Академика Коптюга, 4/1 АНО ДПО Городские математические кружки "Совёнок"</div>
+<strong>Иванова Екатерина Николаевна</strong>
+<div><a href="tel:+79537762898">+79537762898</a></div>
+<div><a href="mailto:contact.sovenok@gmail.com">contact.sovenok@gmail.com</a></div>
+</section>
+<section class="v-card" data-city="Новосибирск" data-junior="0" data-lat="55.03" data-lon="82.92" data-senior="1" id="venue-38">
+<h3>Новосибирск</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">проспект Академика Коптюга, 4/1 АНО ДПО Городские математические кружки "Совёнок"</div>
+<strong>Иванова Екатерина Николаевна</strong>
+<div><a href="tel:+79537762898">+79537762898</a></div>
+<div><a href="mailto:contact.sovenok@gmail.com">contact.sovenok@gmail.com</a></div>
+<div class="v-note">Только для участников из Новосибирской области</div>
+</section>
+<section class="v-card" data-city="Омск" data-junior="1" data-lat="54.99" data-lon="73.37" data-senior="0" id="venue-15">
+<h3>Омск</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Андрианова, 4. МОЦРО 117</div>
+<strong>Чернявская Ирина Александровна</strong>
+<div><a href="tel:+79136447848">+79136447848</a></div>
+<div><a href="mailto:chern-iren@yandex.ru">chern-iren@yandex.ru</a></div>
+</section>
+<section class="v-card" data-city="Омск" data-junior="0" data-lat="54.99" data-lon="73.37" data-senior="1" id="venue-39">
+<h3>Омск</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">МОЦРО № 117, ул. Андрианова, 4</div>
+<strong>Чернявская Ирина Александровна</strong>
+<div><a href="tel:+79136447848">+79136447848</a></div>
+<div><a href="mailto:chern-iren@yandex.ru">chern-iren@yandex.ru</a></div>
+<div class="v-note">Только для участников из Омской области</div>
+</section>
+<section class="v-card" data-city="Пафос, Кипр" data-junior="1" data-lat="34.77" data-lon="32.42" data-senior="1" id="venue-30">
+<h3>Пафос, Кипр</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">2 Danais Avenue, Paphos 8042, Neapolis University Pafos</div>
+<strong>Юрко Андрей Сергеевич</strong>
+<div><a href="tel:+35799079024">+35799079024</a></div>
+<div><a href="mailto:andreiiurko01@gmail.com">andreiiurko01@gmail.com</a></div>
+</section>
+<section class="v-card" data-city="Пенза" data-junior="1" data-lat="53.2" data-lon="45.02" data-senior="0" id="venue-16">
+<h3>Пенза</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">Леонова, 32а, Новая школа</div>
+<strong>Цепкова Наталья Михайловна</strong>
+<div><a href="tel:+79004675687">+79004675687</a></div>
+<div><a href="mailto:spirinskaya@yandex.ru">spirinskaya@yandex.ru</a></div>
+</section>
+<section class="v-card" data-city="Пенза" data-junior="0" data-lat="53.2" data-lon="45.02" data-senior="1" id="venue-40">
+<h3>Пенза</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">Губернский лицей, ул. Попова, 66</div>
+<strong>Цепкова Наталья Михайловна</strong>
+<div><a href="mailto:spirinskaya@yandex.ru">spirinskaya@yandex.ru</a></div>
+<div class="v-note">Только для участников из Пензенской области</div>
+</section>
+<section class="v-card" data-city="Ростов-на-Дону" data-junior="1" data-lat="47.23" data-lon="39.72" data-senior="0" id="venue-17">
+<h3>Ростов-на-Дону</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">проспект Буденновский, д.80, оф.301, Центр олимпиадной подготовки "МатФормат"</div>
+<strong>Катерина Забазнова</strong>
+<div><a href="tel:+79188984709">+79188984709</a></div>
+<div><a href="mailto:zabaznova@mail.ru">zabaznova@mail.ru</a></div>
+<div class="v-note">Только для участников из Ростовской области</div>
+</section>
+<section class="v-card" data-city="Ростов-на-Дону" data-junior="0" data-lat="47.23" data-lon="39.72" data-senior="1" id="venue-41">
+<h3>Ростов-на-Дону</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">проспект Буденновский, д.80, оф.301, Центр олимпиадной подготовки "МатФормат"</div>
+<strong>Катерина Забазнова</strong>
+<div><a href="tel:+79188984709">+79188984709</a></div>
+<div><a href="mailto:zabaznova@mail.ru">zabaznova@mail.ru</a></div>
+<div class="v-note">Только 7–10 классы, только для участников из Ростовской области</div>
+</section>
+<section class="v-card" data-city="Санкт-Петербург" data-junior="1" data-lat="59.94" data-lon="30.32" data-senior="1" id="venue-32">
+<h3>Санкт-Петербург</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">Лицей № 533, ул. Таллинская, 26, корпус 2</div>
+<strong>ЮМШ · общий телефон</strong>
+<div><a href="tel:+78125739732">+78125739732</a></div>
+</section>
+<section class="v-card" data-city="Саратов" data-junior="1" data-lat="51.53" data-lon="46.03" data-senior="1" id="venue-18">
+<h3>Саратов</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Большая Казачья, 112, корпус 9, ком. 403, Научно-образовательный математический центр "Математика технологий будущего"</div>
+<strong>Дмитриев Олег Юрьевич</strong>
+<div><a href="tel:+79063023036">+79063023036</a></div>
+<div><a href="mailto:dmitrievoleg@yandex.ru">dmitrievoleg@yandex.ru</a></div>
+</section>
+<section class="v-card" data-city="Тбилиси, Грузия" data-junior="1" data-lat="41.72" data-lon="44.79" data-senior="0" id="venue-31">
+<h3>Тбилиси, Грузия</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">район Сабуртало ул. Симона Канделаки, д. 39 (Chiti.Club.Saburtalo)</div>
+<strong>Говорко Галина Валерьевна</strong>
+<div><a href="mailto:galkaphoto@gmail.com">galkaphoto@gmail.com</a></div>
+</section>
+<section class="v-card" data-city="Томск" data-junior="1" data-lat="56.49" data-lon="84.95" data-senior="1" id="venue-19">
+<h3>Томск</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">пр. Ленина, 36, корпус 2, Научно-образовательный математический центр НИ ТГУ</div>
+<strong>Гриншпон Яков Самуилович</strong>
+<div><a href="tel:+79069476245">+79069476245</a></div>
+<div><a href="mailto:grinshpon@mail.ru">grinshpon@mail.ru</a></div>
+</section>
+<section class="v-card" data-city="Тюмень" data-junior="1" data-lat="57.15" data-lon="65.53" data-senior="0" id="venue-20">
+<h3>Тюмень</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Ленина, 16, Школа одаренных, ФГАОУ ВО Тюменский государственный университет</div>
+<strong>Горечин Егор Николаевич</strong>
+<div><a href="tel:+79224757322">+79224757322</a></div>
+<div><a href="mailto:e.n.gorechin@utmn.ru">e.n.gorechin@utmn.ru</a></div>
+</section>
+<section class="v-card" data-city="Тюмень" data-junior="0" data-lat="57.15" data-lon="65.53" data-senior="1" id="venue-42">
+<h3>Тюмень</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Ленина, 16, Школа одаренных, ФГАОУ ВО Тюменский государственный университет</div>
+<strong>Горечин Егор Николаевич</strong>
+<div><a href="tel:+79224757322">+79224757322</a></div>
+<div><a href="mailto:e.n.gorechin@utmn.ru">e.n.gorechin@utmn.ru</a></div>
+<div class="v-note">Только для участников из Тюменской и Курганской областей</div>
+</section>
+<section class="v-card" data-city="Улан-Удэ" data-junior="1" data-lat="51.83" data-lon="107.58" data-senior="0" id="venue-21">
+<h3>Улан-Удэ</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Кабанская, 28а, Лицей-интернат №61, ЦПОС РБ</div>
+<strong>Гусева Ирина Сергеевна</strong>
+<div><a href="mailto:ig_19@mail.ru">ig_19@mail.ru</a>, <a href="https://t.me/GusevaIS" rel="nofollow">https://t.me/GusevaIS</a></div>
+<div class="v-note">Только для участников из Республики Бурятия</div>
+</section>
+<section class="v-card" data-city="Улан-Удэ" data-junior="0" data-lat="51.83" data-lon="107.58" data-senior="1" id="venue-43">
+<h3>Улан-Удэ</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">РЦ «Асториум», ул. Краснофлотская, 2</div>
+<strong>Гусева Ирина Сергеевна</strong>
+<div><a href="mailto:ig_19@mail.ru">ig_19@mail.ru</a></div>
+<div class="v-note">Только для участников из Республики Бурятия</div>
+</section>
+<section class="v-card" data-city="Ульяновск" data-junior="1" data-lat="54.31" data-lon="48.4" data-senior="1" id="venue-22">
+<h3>Ульяновск</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Университетская набережная, зд.2</div>
+<strong>Самойлов Леонид Михалович</strong>
+<div><a href="mailto:samoilov_l@rambler.ru">samoilov_l@rambler.ru</a></div>
+<div class="v-note">Только для участников из Ульяновской области</div>
+</section>
+<section class="v-card" data-city="Уфа" data-junior="1" data-lat="54.73" data-lon="55.96" data-senior="1" id="venue-23">
+<h3>Уфа</h3>
+<div class="v-grades"><i></i>4–6 классы <i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Мира, 14, ЦРТ "Аврора"</div>
+<strong>Столяров Александр Викторович</strong>
+<div><a href="tel:+79991335753">+79991335753</a></div>
+<div><a href="mailto:moum93@yandex.ru">moum93@yandex.ru</a></div>
+<div class="v-note">Только для участников из респ. Башкортостан</div>
+</section>
+<section class="v-card" data-city="Челябинск" data-junior="1" data-lat="55.16" data-lon="61.4" data-senior="0" id="venue-24">
+<h3>Челябинск</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">ул. Энгельса, 36А, Образовательный центр "Просто класс"</div>
+<strong>Богатырева Екатерина Александровна</strong>
+<div><a href="https://t.me/kate_bogatrv" rel="nofollow">https://t.me/kate_bogatrv</a></div>
+<div class="v-note">Возможно изменение места олимпиады.</div>
+</section>
+<section class="v-card" data-city="Челябинск" data-junior="0" data-lat="55.16" data-lon="61.4" data-senior="1" id="venue-44">
+<h3>Челябинск</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ул. Энгельса, 36А, Образовательный центр "Просто класс"</div>
+<strong>Богатырева Екатерина Александровна</strong>
+<div><a href="https://t.me/kate_bogatrv" rel="nofollow">https://t.me/kate_bogatrv</a></div>
+</section>
+<section class="v-card" data-city="Ярославль" data-junior="1" data-lat="57.63" data-lon="39.89" data-senior="0" id="venue-25">
+<h3>Ярославль</h3>
+<div class="v-grades"><i></i>4–6 классы </div>
+<div class="v-address">место проведения уточняется</div>
+<strong>Богомолов Юрий Викторович</strong>
+<div><a href="mailto:yuribogomolov@gmail.com">yuribogomolov@gmail.com</a>, <a href="https://t.me/yuri_bogomolov" rel="nofollow">https://t.me/yuri_bogomolov</a></div>
+<div class="v-note">Только для участников из Ярославской обл.</div>
+</section>
+<section class="v-card" data-city="Ярославль" data-junior="0" data-lat="57.63" data-lon="39.89" data-senior="1" id="venue-45">
+<h3>Ярославль</h3>
+<div class="v-grades"><i class="senior"></i>7–11 классы</div>
+<div class="v-address">ЯрГУ, лаборатория дискретной и вычислительной геометрии им. Б. Н. Делоне, ул. Комсомольская, 3 (вход со стороны ул. Первомайской)</div>
+<strong>Богомолов Юрий Викторович</strong>
+<div><a href="mailto:yuribogomolov@gmail.com">yuribogomolov@gmail.com</a>, <a href="https://t.me/yuri_bogomolov" rel="nofollow">https://t.me/yuri_bogomolov</a></div>
+<div class="v-note">Только для участников из Ярославской обл.</div>
+</section>
+</div>
+</section>
+<nav aria-label="На уровень выше" class="return-links"><a href="/YUMSH-design/olymp/"><span aria-hidden="true">←</span> Олимпиада ЮМШ</a></nav>
+</article>
+</main><footer></footer></body></html>

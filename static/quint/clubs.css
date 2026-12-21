@@ -1,0 +1,32 @@
+.club-schedule {margin:32px 0;color:#183450}
+.club-schedule table {width:100%;border-spacing:0;border-collapse:separate;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #dae4ee;font-size:16px;line-height:1.5}
+.club-schedule caption {text-align:left;font-size:1.3rem;font-weight:700;margin-bottom:16px}
+.club-schedule :is(th,td) {padding:14px 12px;border:0;text-align:left;vertical-align:top}
+.club-schedule thead th {background:#183450;color:white;font-size:14px}
+.club-schedule tbody tr:nth-child(even) {background:#f2f6fa}
+.club-schedule tbody th {white-space:nowrap;color:#183450;font-weight:bold}
+.club-schedule thead th {overflow-wrap:anywhere}
+@media(min-width:841px) {
+ .club-schedule :is(th,td) {overflow-wrap:normal;word-break:normal;padding:14px 10px}
+ .club-schedule td:nth-child(3) {width:42%}
+ .club-schedule:not(.short-schedule) th:first-child {width:1%;overflow-wrap:normal}
+ .club-schedule:not(.short-schedule) :is(th,td):nth-child(2) {min-width:5em;overflow-wrap:normal;text-align:center}
+ .club-schedule:not(.short-schedule) td:last-child {width:36%;text-wrap:balance}
+}
+.club-schedule ~ h2 {border-top:1px solid #d9e2eb;padding-top:22px;margin:26px 0;font-size:1.4rem}
+@media(max-width:840px) {
+ .club-schedule :is(table,caption,tbody,tr,th,td) {display:block}
+ .club-schedule thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .club-schedule tbody tr {padding:14px}
+ .club-schedule tbody :is(td,th) {width:auto;padding:5px 0}
+ .club-schedule tbody th {white-space:normal}
+ .club-schedule tbody th::before {content:attr(data-label) " "}
+ .club-schedule td::before {content:attr(data-label);display:block;font-size:13px;font-weight:600;color:#526782}
+ .club-schedule caption {padding:12px 14px;margin:0;background:#183450;color:white}
+}
+.club-schedule {scroll-margin-top:120px}
+.short-schedule tbody th {white-space:normal}
+.club-schedule td span {display:inline-block;padding:1px 8px;border-radius:10px;background:#ffdf95;color:#513605;font-size:14px}
+@media(min-width:841px){.short-schedule td:last-child {width:41%;text-wrap:wrap}}
+@media(max-width:840px){.short-schedule tbody th::before {content:none}}
+article.post :is(h2,h3)[id] {scroll-margin-top:8rem}

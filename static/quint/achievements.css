@@ -1,0 +1,90 @@
+.school-results,.award-filter {display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 26px}
+article .school-results a,.award-filter button {padding:12px 16px;border:0;border-radius:10px;background:#193951;color:white;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+article .school-results a:is(:hover,[aria-current]),.award-filter button:hover {color:#16324c;background:#ffcd72}
+.award-filter {background:#edf4f8;padding:18px;border-radius:16px;align-items:end}
+.award-filter label {flex:1 1 190px;min-width:0;color:#183450;font-size:14px;font-weight:600}
+.award-filter :is(select,input) {display:block;box-sizing:border-box;width:100%;height:42px;padding:6px 10px;margin-top:6px;border-radius:8px;background:white;color:#162f47;border:1px solid #bcceda;font:inherit}
+.award-filter a {padding:12px}
+.award-heading {padding:16px 20px;background:#edf4f8;color:#183450;border-left:4px solid #ffa540;border-radius:0 12px 12px 0;margin-top:24px}
+.award-heading strong {font-size:.85rem;color:#335d79}
+article .award-heading h3 {margin:.2em 0;font-size:1.18rem}
+.award-row {display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:12px;padding:14px 8px;border-bottom:1px solid #dae4ed}
+.award-row b {color:#183450}
+.award-row a {font-size:.9rem}
+.exam-scroll {overflow-x:auto;border-radius:12px}
+.exam-summary {width:100%;border-collapse:collapse}
+.exam-summary :is(th,td) {padding:14px;text-align:left;border-bottom:1px solid #dae4ed}
+.exam-summary thead th {background:#193951;color:white}
+.exam-summary td[colspan] {padding:40px 15px;text-align:center;background:#f3f7fa}
+@media(max-width:640px){.award-row {grid-template-columns:1fr;gap:4px}.school-results a{flex:auto;text-align:center}}
+.cohort-links {
+    display:grid;gap:10px;width:100%;margin:20px 0;
+    /* Six gaps plus 1px of rounding room for seven equal columns. */
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,max(4.6em,calc((100% - 61px) / 7))),1fr));
+}
+article .cohort-links a {
+    display:grid;place-items:center;box-sizing:border-box;
+    min-width:0;min-height:44px;padding:8px 4px;text-align:center;
+    background:#edf4f8;border-radius:10px;color:#193951;text-decoration:none;
+    font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+}
+article .cohort-links a:hover {background:#ffda94}
+article .cohort-links a[aria-current] {background:#ffcd72;color:#16324c}
+#years {scroll-margin-top:110px}
+.award-totals.exam-profile {grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){.award-totals.exam-profile {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.award-totals.exam-profile {grid-template-columns:1fr}}
+.exam-profile b {margin-top:.5rem}
+article details.cohort {scroll-margin-top:110px;margin:20px 0;border:1px solid #dae4ed;border-radius:14px;overflow:hidden;padding:0}
+.cohort summary {background:#193951;color:white;font-size:1.16rem;font-weight:700;padding:16px 20px}
+.cohort summary::marker {color:#ffbc58}
+.student-awards {padding:18px 22px;border-bottom:1px solid #dae4ed}
+.student-awards:last-child {border-bottom:0}
+article .student-awards h3 {margin:0 0 10px;color:#183450;font-size:1.15rem}
+.student-result {display:grid;grid-template-columns:95px 1fr;gap:12px;line-height:1.5;font-size:.96rem}
+.student-result + .student-result {margin-top:12px;padding-top:12px;border-top:1px dashed #dbe3eb}
+.student-result strong {background:#fff0ce;color:#623b00;display:inline-block;padding:2px 8px;border-radius:6px}
+.student-result small,.student-result a {display:block;font-size:.87rem;margin-top:4px}
+.student-result small {padding-left:8px;color:#496279}
+@media(max-width:520px){.student-result{grid-template-columns:1fr;gap:6px}.student-result small{display:inline}.student-awards{padding:15px}}
+article .school-results a {
+    flex:1 0 auto;text-align:center;font-size:15px;
+    display:inline-flex; align-items:center; justify-content:space-between;
+    gap:.65rem; padding-inline:1rem;
+}
+article .school-results a::after {
+    content:"→"; color:#ffb35a; font-size:1.3em; font-weight:400; line-height:1;
+}
+article .school-results a:not([aria-current]):is(:hover,:focus-visible) {
+    background:#30577a; color:white;
+}
+article .school-results a[aria-current]::after {color:inherit}
+@media(max-width:760px) {
+    .school-results {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+    article .school-results a {padding-inline:12px;text-align:left;overflow-wrap:anywhere}
+}
+@media(max-width:380px) {
+    .school-results {grid-template-columns:1fr}
+}
+.award-totals {display:grid;grid-template-columns:repeat(auto-fit,minmax(124px,1fr));gap:10px;margin:20px 0}
+.award-totals div {background:#edf4f8;color:#193951;padding:16px 12px;border-radius:12px;font-size:.9rem;font-weight:600}
+.award-totals b {display:block;font-size:1.8rem;line-height:1.25;margin-bottom:4px}
+.award-totals div:first-child {background:#193951;color:white}
+.award-totals div:first-child b {color:#ffda94}
+.stat-group summary span {float:right;background:#ffda94;color:#193951;padding:1px 10px;border-radius:16px;font-size:.9rem}
+.stat-group .exam-scroll {border-radius:0}
+.stat-group .exam-summary thead th {background:#edf4f8;color:#193951}
+.stat-group .exam-summary :is(th,td) {padding:12px 10px;font-size:.94rem}
+.stat-group .exam-summary tbody tr:nth-child(even) {background:#f5f9fc}
+.team-stat .student-result {grid-template-columns:minmax(112px,16%) 1fr}
+.team-stat .student-result h3 {margin:0 0 4px}
+.mixed-team {display:inline-block;margin:4px 0 0 10px;border-radius:8px;padding:3px 10px;background:#ffebc6;color:#533912;font-size:.86rem}
+@media(max-width:600px){.team-stat .student-result{grid-template-columns:1fr}.mixed-team{margin-left:0;display:table}.stat-group summary{font-size:1rem}}
+.student-awards:not(.team-stat) .student-result {grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:start}
+.student-awards:not(.team-stat) .student-result > div + div {overflow-wrap:anywhere}
+.student-awards:not(.team-stat) .student-result > div + div small {padding-left:0}
+@media(max-width:560px){
+  .student-awards:not(.team-stat) .student-result {grid-template-columns:minmax(0,1fr);gap:6px}
+  .student-awards:not(.team-stat) .student-result > div:first-child {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+  .student-awards:not(.team-stat) .student-result small {margin:0;padding:0;display:block}
+}
