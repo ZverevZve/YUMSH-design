@@ -490,3 +490,30 @@ article.post .photos-contain img {object-fit:contain}
  .photo-gallery[class] {grid-template-columns:1fr}
  article.post .photo-gallery img {aspect-ratio:auto}
 }
+
+/* Home directions: use the symbol from each original card and an HTML caption. */
+.cards .card .direction {
+    display:block; position:relative; container-type:inline-size;
+    aspect-ratio:532/300; background:#fff; border-radius:10px;
+    box-shadow:0 16px 48px var(--shadow-color); color:#000;
+}
+.cards .card .direction img {
+    display:block; width:100%; height:auto; border-radius:0;
+    box-shadow:none; transform:none; transition:none;
+}
+.direction span {
+    position:absolute; inset:0; display:grid; place-items:center;
+    font:700 11cqw/1 Cambria,Georgia,"Times New Roman",serif;
+}
+.direction-camp img {clip-path:inset(0 0 0 50%)}
+.direction-camp span {right:48%}
+.direction-class img {clip-path:inset(0 68% 0 0)}
+.direction-class span {left:30%;color:#f00;font-size:15cqw}
+.direction-club img {clip-path:inset(0 50% 0 0)}
+.direction-club span {left:50%}
+.direction-olymp img {clip-path:inset(0 0 30% 0)}
+.direction-olymp span {top:65%}
+@media (prefers-reduced-motion:no-preference) {
+    .direction {transition:transform .25s ease}
+    .direction:is(:hover,:focus-visible) {transform:translateY(-4px)}
+}
